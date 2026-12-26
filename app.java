@@ -4,3 +4,4 @@ public class App {
     }
 }
 // Added in Version 2: user login module
+// Added in Version 3: database connection
